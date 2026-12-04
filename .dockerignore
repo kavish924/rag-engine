@@ -10,3 +10,5 @@ eval/results/
 node_modules/
 .env
 docs/*.pdf
+.venv*/
+*.log

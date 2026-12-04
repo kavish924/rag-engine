@@ -8,3 +8,5 @@ eval/results/
 .pytest_cache/
 *.egg-info/
 frontend/.streamlit/
+.venv*/
+*.log

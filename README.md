@@ -4,7 +4,21 @@ A Retrieval-Augmented Generation system built to demonstrate hybrid retrieval, m
 
 ## Status
 
-This project is under active development. The eval numbers below are **preliminary** — see  before treating any score as representative of system quality.
+This project is under active development. The latest committed eval run ([`eval/results/latest.json`](eval/results/latest.json), 26 cases) scored:
+
+| Correctness | Faithfulness | Retrieval relevance | Citation accuracy |
+|---|---|---|---|
+| 0.70 | 0.73 | 0.96 | 1.00 |
+
+Treat these as **preliminary**: the golden set is small, and correctness and faithfulness are judged by a small local model (`llama3.2`).
+
+## Screenshots
+
+Two questions side by side in the Streamlit UI: answers with confidence scores, verified and unsupported citations, and the retrieved chunks.
+
+![Answers with confidence scores](docs/screenshots/answer-confidence.png)
+![Citation verification and retrieved chunks](docs/screenshots/citations-retrieved-chunks.png)
+![Chunk details](docs/screenshots/chunk-details.png)
 
 ## Architecture
 
